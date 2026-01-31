@@ -1,0 +1,8 @@
+{
+  "name": "GearSwap Marketplace",
+  "description": "A premium peer-to-peer marketplace for outdoor and sports equipment with AI-powered listing optimization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
